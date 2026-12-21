@@ -17,7 +17,7 @@ body{font-family:"Poppins",system-ui,-apple-system,"Segoe UI",sans-serif;color:#
 background:radial-gradient(900px 520px at 85% -8%,rgba(232,180,120,.09),transparent 60%),linear-gradient(180deg,#07242f,var(--bg) 340px,var(--bg-deep))}
 img{max-width:100%;display:block}a{color:inherit}
 .wrap{width:min(680px,calc(100% - 32px));margin-inline:auto}
-img,video{max-width:100%}
+img{max-width:100%}
 .options>*,.sites>*,.receive>*,.includes>*,.summary>div>*{min-width:0}
 .gold{color:var(--gold)}
 .topbar{border-bottom:1px solid rgba(232,180,120,.22);background:rgba(4,22,31,.55)}
@@ -41,12 +41,7 @@ h1{margin-top:10px;font-size:clamp(31px,7vw,44px);line-height:1.16;font-weight:8
 .media-head{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:14px 18px;background:linear-gradient(180deg,#0d3444,#0a2c3a)}
 .media-head b{font-size:14.5px;font-weight:600}
 .media-head span{flex:none;border:1px solid var(--gold-dim);color:var(--gold2);border-radius:999px;padding:3px 12px;font-size:12.5px;font-weight:600}
-.media video,.site-card video{width:100%;height:auto;aspect-ratio:4/5;object-fit:contain;display:block;background:var(--bg-deep)}
-.video-wrap{position:relative;background:var(--bg-deep)}
-.play-overlay{position:absolute;inset:0;width:100%;height:100%;display:none;place-items:center;background:rgba(4,22,31,.28);border:none;cursor:pointer;padding:0}
-.play-overlay.show{display:grid}
-.play-overlay span{width:64px;height:64px;border-radius:50%;background:linear-gradient(180deg,var(--gold2),var(--gold));display:grid;place-items:center;box-shadow:0 10px 28px rgba(0,0,0,.4)}
-.play-overlay svg{width:26px;height:26px;color:var(--ink);margin-left:3px}
+.media img,.site-card img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;display:block;background:var(--bg-deep)}
 .media figcaption{display:flex;gap:9px;align-items:flex-start;padding:13px 18px;color:var(--muted);font-size:13.5px;background:rgba(10,44,58,.5)}
 .media figcaption .ck{margin-top:1px}
 .quiz{margin-top:26px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(180deg,rgba(13,52,68,.92),rgba(8,38,51,.95));padding:clamp(22px,4.5vw,32px);box-shadow:0 22px 50px rgba(0,0,0,.32);scroll-margin-top:18px}
@@ -200,7 +195,7 @@ section{padding-top:42px;margin-top:42px}
 
   <figure class="media">
     <div class="media-head"><b>Veja um site feito por mim antes de responder</b><span>Feito por mim</span></div>
-    <div class="video-wrap"><video class="auto-video" src="assets/site-1.mp4" poster="assets/site-1-capa.jpg" width="720" height="900" autoplay muted loop playsinline webkit-playsinline disablepictureinpicture preload="auto" aria-label="Vídeo de um site de advocacia feito por José Lima, rolando na tela"></video><button class="play-overlay" type="button" aria-label="Tocar vídeo"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span></button></div>
+    <img src="assets/site-1.gif" width="360" height="450" alt="Site de advocacia feito por José Lima, rolando na tela" fetchpriority="high">
     <figcaption><i class="ck">✓</i><span>Site feito por mim. O seu sai com seu nome, suas cores e seus serviços.</span></figcaption>
   </figure>
 </div>
@@ -286,12 +281,12 @@ section{padding-top:42px;margin-top:42px}
   <h2 class="sec-title">Sites feitos por mim</h2>
   <p class="sec-sub">Veja sites que eu fiz, rolando na tela. O seu sai com seu nome, suas cores e seus serviços.</p>
   <div class="sites">
-    <figure class="site-card"><div class="video-wrap"><video class="auto-video" src="assets/site-1.mp4" poster="assets/site-1-capa.jpg" width="720" height="900" autoplay muted loop playsinline webkit-playsinline disablepictureinpicture preload="metadata" aria-label="Vídeo de site de advocacia feito por José Lima, rolando na tela"></video><button class="play-overlay" type="button" aria-label="Tocar vídeo"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span></button></div><figcaption><b>Advocacia</b><span><i class="ck">✓</i>Feito por mim</span></figcaption></figure>
-    <figure class="site-card"><div class="video-wrap"><video class="auto-video" src="assets/site-2.mp4" poster="assets/site-2-capa.jpg" width="720" height="900" autoplay muted loop playsinline webkit-playsinline disablepictureinpicture preload="metadata" aria-label="Vídeo de site de nutricionista feito por José Lima, rolando na tela"></video><button class="play-overlay" type="button" aria-label="Tocar vídeo"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span></button></div><figcaption><b>Nutrição</b><span><i class="ck">✓</i>Feito por mim</span></figcaption></figure>
-    <figure class="site-card"><div class="video-wrap"><video class="auto-video" src="assets/site-3.mp4" poster="assets/site-3-capa.jpg" width="720" height="900" autoplay muted loop playsinline webkit-playsinline disablepictureinpicture preload="metadata" aria-label="Vídeo de site de psicóloga feito por José Lima, rolando na tela"></video><button class="play-overlay" type="button" aria-label="Tocar vídeo"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span></button></div><figcaption><b>Psicologia</b><span><i class="ck">✓</i>Feito por mim</span></figcaption></figure>
-    <figure class="site-card"><div class="video-wrap"><video class="auto-video" src="assets/site-4.mp4" poster="assets/site-4-capa.jpg" width="720" height="900" autoplay muted loop playsinline webkit-playsinline disablepictureinpicture preload="metadata" aria-label="Vídeo de site de personal trainer feito por José Lima, rolando na tela"></video><button class="play-overlay" type="button" aria-label="Tocar vídeo"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span></button></div><figcaption><b>Personal trainer</b><span><i class="ck">✓</i>Feito por mim</span></figcaption></figure>
-    <figure class="site-card"><div class="video-wrap"><video class="auto-video" src="assets/site-5.mp4" poster="assets/site-5-capa.jpg" width="720" height="900" autoplay muted loop playsinline webkit-playsinline disablepictureinpicture preload="metadata" aria-label="Vídeo de site de advocacia previdenciária feito por José Lima, rolando na tela"></video><button class="play-overlay" type="button" aria-label="Tocar vídeo"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span></button></div><figcaption><b>Advocacia previdenciária</b><span><i class="ck">✓</i>Feito por mim</span></figcaption></figure>
-    <figure class="site-card"><div class="video-wrap"><video class="auto-video" src="assets/site-6.mp4" poster="assets/site-6-capa.jpg" width="720" height="900" autoplay muted loop playsinline webkit-playsinline disablepictureinpicture preload="metadata" aria-label="Vídeo de site de advocacia trabalhista feito por José Lima, rolando na tela"></video><button class="play-overlay" type="button" aria-label="Tocar vídeo"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span></button></div><figcaption><b>Advocacia trabalhista</b><span><i class="ck">✓</i>Feito por mim</span></figcaption></figure>
+    <figure class="site-card"><img src="assets/site-1.gif" width="360" height="450" alt="Site de advocacia feito por José Lima, rolando na tela" loading="lazy" decoding="async"><figcaption><b>Advocacia</b><span><i class="ck">✓</i>Feito por mim</span></figcaption></figure>
+    <figure class="site-card"><img src="assets/site-2.gif" width="360" height="450" alt="Site de nutricionista feito por José Lima, rolando na tela" loading="lazy" decoding="async"><figcaption><b>Nutrição</b><span><i class="ck">✓</i>Feito por mim</span></figcaption></figure>
+    <figure class="site-card"><img src="assets/site-3.gif" width="360" height="450" alt="Site de psicóloga feito por José Lima, rolando na tela" loading="lazy" decoding="async"><figcaption><b>Psicologia</b><span><i class="ck">✓</i>Feito por mim</span></figcaption></figure>
+    <figure class="site-card"><img src="assets/site-4.gif" width="360" height="450" alt="Site de personal trainer feito por José Lima, rolando na tela" loading="lazy" decoding="async"><figcaption><b>Personal trainer</b><span><i class="ck">✓</i>Feito por mim</span></figcaption></figure>
+    <figure class="site-card"><img src="assets/site-5.gif" width="360" height="450" alt="Site de advocacia previdenciária feito por José Lima, rolando na tela" loading="lazy" decoding="async"><figcaption><b>Advocacia previdenciária</b><span><i class="ck">✓</i>Feito por mim</span></figcaption></figure>
+    <figure class="site-card"><img src="assets/site-6.gif" width="360" height="450" alt="Site de advocacia trabalhista feito por José Lima, rolando na tela" loading="lazy" decoding="async"><figcaption><b>Advocacia trabalhista</b><span><i class="ck">✓</i>Feito por mim</span></figcaption></figure>
   </div>
 </section>
 
@@ -446,60 +441,6 @@ section{padding-top:42px;margin-top:42px}
     document.getElementById("waBtn").href="https://wa.me/"+WA+"?text="+encodeURIComponent(lines.join("\n"));
   }
   document.getElementById("bumpCheck").addEventListener("change",updateTotal);
-  var videos=Array.prototype.slice.call(document.querySelectorAll(".auto-video"));
-  function overlayOf(v){
-    var wrap=v.closest(".video-wrap");
-    return wrap?wrap.querySelector(".play-overlay"):null;
-  }
-  function tryPlay(v){
-    v.muted=true;v.defaultMuted=true;v.playsInline=true;
-    v.setAttribute("muted","");v.setAttribute("playsinline","");
-    if(!v.paused)return;
-    var pr=v.play();
-    if(pr&&pr.catch)pr.catch(function(){
-      var ov=overlayOf(v);
-      if(ov&&v._inView)ov.classList.add("show");
-    });
-  }
-  function playVisible(){
-    videos.forEach(function(v){if(v._inView)tryPlay(v);});
-  }
-  videos.forEach(function(v){
-    v.muted=true;v.defaultMuted=true;v.playsInline=true;
-    v.setAttribute("muted","");v.setAttribute("playsinline","");
-    v._inView=false;
-    var ov=overlayOf(v);
-    v.addEventListener("playing",function(){if(ov)ov.classList.remove("show");});
-    v.addEventListener("pause",function(){
-      if(ov&&v._inView&&!document.hidden)ov.classList.add("show");
-    });
-    v.addEventListener("canplay",function(){if(v._inView)tryPlay(v);});
-    v.addEventListener("click",function(){tryPlay(v);});
-    if(ov)ov.addEventListener("click",function(){tryPlay(v);});
-  });
-  if("IntersectionObserver" in window){
-    var io=new IntersectionObserver(function(entries){
-      entries.forEach(function(e){
-        e.target._inView=e.isIntersecting;
-        if(e.isIntersecting){tryPlay(e.target);}
-        else{
-          e.target.pause();
-          var ov=overlayOf(e.target);
-          if(ov)ov.classList.remove("show");
-        }
-      });
-    },{threshold:0.1,rootMargin:"150px 0px"});
-    videos.forEach(function(v){io.observe(v);});
-  }else{
-    videos.forEach(function(v){v._inView=true;tryPlay(v);});
-  }
-  document.addEventListener("visibilitychange",function(){
-    if(!document.hidden)playVisible();
-  });
-  window.addEventListener("pageshow",playVisible);
-  ["pointerdown","touchstart","keydown"].forEach(function(evt){
-    document.addEventListener(evt,playVisible,{passive:true});
-  });
 })();
 </script>
 </body>
